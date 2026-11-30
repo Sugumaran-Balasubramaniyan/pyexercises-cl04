@@ -59,5 +59,5 @@ def detailed_message(num):
     else:
         return "The number is odd."
 
-number = 5
+number = -1
 print(detailed_message(number))
